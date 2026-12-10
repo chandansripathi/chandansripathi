@@ -1,8 +1,11 @@
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/chandansripathi/chandansripathi/master/CS%20Logo%203000x3000%20White.png" alt="Chandan Sripathi" width="130">
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./img/cs-logo-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./img/cs-logo-black.svg">
+    <img src="./img/cs-logo-black.svg" alt="Chandan Sripathi" width="130">
+  </picture>
   <h1>Chandan Sripathi</h1>
 
   <p>
